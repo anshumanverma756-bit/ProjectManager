@@ -6,3 +6,4 @@ import { forgotPasswordMailgenContent, sendEmail } from "../utils/mail.js";
 import { emailVerificationMailgenContent } from "../utils/mail.js";
 import crypto from "crypto";
 import jwt from "jsonwebtoken";
+
