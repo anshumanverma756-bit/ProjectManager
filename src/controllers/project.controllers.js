@@ -20,15 +20,9 @@ const addMembersToProject = asyncHandler(async (req,res)=> {
 const createProject = asyncHandler(async (req,res)=>{
 
 });
-
-
-const getProjectByID = asyncHandler(async(req,res)=>{
+const updateProject = asyncHandler(async (req,res)=>{
 
 });
-
-const createProject = asyncHandler(async(req,res)=>{
-
-}) 
 
 
 const deleteProject = asyncHandler(async (req, res)=>{
@@ -46,5 +40,5 @@ const updateMemberRole = asyncHandler(async(req,res) => {
 });
 
 export {
-    addMembersToProject,createProject,deleteMember,getProjectByID, getProjects ,getProjectMembers
+    addMembersToProject,createProject,deleteMember,getProjectByID, getProjects ,getProjectMembers,updateMemberRole,  deleteProject,updateProject
 }
