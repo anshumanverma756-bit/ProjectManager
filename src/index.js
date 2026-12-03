@@ -14,6 +14,7 @@ connectDB()
      app.listen(port, ()=>{
       console.log(`Example app listening on port http://localhost:${port}`);
   });
+  
 })
   .catch((err) => {
     console.error("MongoDB connection error", err);
